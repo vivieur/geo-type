@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ქართული კლავიატურის ტრენერი (Georgian Typing Trainer)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <h1>ქართული აკრეფის ტრენერი</h1>
+        <p class="instructions">აკრიფეთ მოცემული ტექსტი. (Type the text below.)</p>
+
+        <div id="typing-text-display" class="typing-text-display">
+            </div>
+
+        <textarea id="typing-input" class="typing-input" rows="5" placeholder="დაიწყეთ აკრეფა აქ..."></textarea>
+
+        <div class="feedback-area">
+            <div id="wpm-display">სიჩქარე (WPM): 0</div>
+            <div id="accuracy-display">სიზუსტე (Accuracy): 100%</div>
+            <button id="start-button">დაწყება (Start)</button>
+        </div>
+
+        <div class="virtual-keyboard">
+            <p>ვირტუალური კლავიატურის ჩვენება (Virtual Keyboard Display)</p>
+            </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

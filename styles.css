@@ -1,0 +1,104 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0; /* Light background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.game-container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 800px;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+}
+
+.instructions {
+    text-align: center;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Typing Text Display Area */
+.typing-text-display {
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin-bottom: 20px;
+    font-size: 24px;
+    line-height: 1.6;
+    height: 120px; /* Fixed height for consistency */
+    overflow: hidden;
+    border-radius: 4px;
+    font-family: "BPG Glaho", "DejaVu Sans", "Sylfaen", sans-serif; /* Use a font that supports Georgian */
+}
+
+/* Individual character spans for feedback */
+.char {
+    white-space: pre; /* Essential for preserving spaces */
+}
+
+.correct {
+    color: green;
+}
+
+.incorrect {
+    color: white;
+    background-color: red;
+    border-bottom: 2px solid darkred; /* Visual emphasis for error */
+}
+
+.current {
+    background-color: yellow;
+    color: #333;
+    border-radius: 2px;
+}
+
+/* Input Area */
+.typing-input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px;
+    font-size: 20px;
+    border: 2px solid #007bff; /* Primary color */
+    border-radius: 4px;
+    resize: none;
+    outline: none;
+    font-family: "BPG Glaho", "DejaVu Sans", "Sylfaen", sans-serif;
+}
+
+/* Feedback/Score Area */
+.feedback-area {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+#start-button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.virtual-keyboard {
+    margin-top: 30px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    text-align: center;
+    background-color: #eee;
+    border-radius: 4px;
+}
